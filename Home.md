@@ -1,0 +1,1 @@
+welcome to the mall wiki now and we will rock it now!
